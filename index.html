@@ -1,9 +1,16 @@
-<!DOCTYPE html>
-   <head>
-      <title>Ozeias Lucas</title>
-   </head>
-<body>
-   <h1>Oi <blink>=</blink>)</h1>
-</body>
+---
+layout: null
+---
 
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>ozeiaslucas</title>
+   </head>
+
+<body>
+   {% for post in site.posts %}
+      <li><a href="{{ post.url }}">{{ post.title }}</a></li>
+    {% endfor %}
+</body>
 </html>
